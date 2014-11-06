@@ -9,6 +9,11 @@
 ## Maybe Harder
 
 
+# Mid priority
+
+## Easy
+- List the actual required properties that should appear to the user in the PropertiesForm
+
 # Lowest priority
 
 - Add script properties : "host"
