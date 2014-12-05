@@ -28,6 +28,8 @@
 - Import template vs. Import script : 
      - import template : absolute path
      - import script : embbed
+- Align
+     - A : align and evenly distribute (smallest side = align, largest side = distribute)
 
 
 # Lowest priority
