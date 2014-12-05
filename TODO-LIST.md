@@ -15,6 +15,8 @@
 
 ## Maybe Harder
 - Fix all bugs
+- Save everything in .symb (annotations)
+
 
 # Mid priority
 
