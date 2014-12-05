@@ -10,6 +10,7 @@
      - hover => name + type (big) + no_name + neurons
      - not hover => name +  type (big) only if css ok
 - Properties : check newline problem
+- Save annotations in .symb and .scripts !!!
 
 
 ## Maybe Harder
