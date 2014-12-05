@@ -22,9 +22,14 @@
 
 ## Easy
 - List the actual required properties that should appear to the user in the PropertiesForm    ~OK
+- Search tab
+     - Search by [type,name]
+     - Complex query [key=value]
 
 # Lowest priority
 
-- Add script properties : "host"
+- Add script properties : "host" (PRT)
+
+## Very hard
 - Add async/seq/sync links to infer automatic multiscripts separation
 - cross-script links should be soon automatically converted to f_send/f_recv pairs)
