@@ -1,7 +1,6 @@
 # Highest priority
 
 ## Easy
-- Name for algo boxes
 - Ecartage
 - Display all details = name + type (big) + no_name + neurons
 - Display not all details = 
