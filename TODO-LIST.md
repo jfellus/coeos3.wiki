@@ -1,21 +1,27 @@
 # Highest priority
 
 ## Easy
-- Load .net (as is!)
-- Save .net (as is!)
-- Handle scripts as groups (property flag "is_script")
-- For now, just ignore cross-script links (but should be soon automatically converted to f_send/f_recv pairs)
+- Copy-Paste : fix bug 
+- Copy-Paste : copy src and dst for cross scripts
+- Name for algo boxes
+- Ecartage
+- Display all details = name + type (big) + no_name + neurons
+- Display not all details = 
+     - hover => name + type (big) + no_name + neurons
+     - not hover => name +  type (big) only if css ok
+- Properties : check newline problem
+
 
 ## Maybe Harder
-
+- Fix all bugs
 
 # Mid priority
 
 ## Easy
-- List the actual required properties that should appear to the user in the PropertiesForm
+- List the actual required properties that should appear to the user in the PropertiesForm    ~OK
 
 # Lowest priority
 
 - Add script properties : "host"
 - Add async/seq/sync links to infer automatic multiscripts separation
-- Automatically generate .net
+- cross-script links should be soon automatically converted to f_send/f_recv pairs)
