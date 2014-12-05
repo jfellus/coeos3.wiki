@@ -33,6 +33,7 @@
 # Lowest priority
 
 - Add script properties : "host" (PRT)
+- Smaller link arrow ends
 
 ## Very hard
 - Add async/seq/sync links to infer automatic multiscripts separation
