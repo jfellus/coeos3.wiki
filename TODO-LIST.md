@@ -25,6 +25,10 @@
 - Search tab
      - Search by [type,name]
      - Complex query [key=value]
+- Import template vs. Import script : 
+     - import template : absolute path
+     - import script : embbed
+
 
 # Lowest priority
 
