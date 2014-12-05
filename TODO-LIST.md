@@ -1,8 +1,6 @@
 # Highest priority
 
 ## Easy
-- Copy-Paste : fix bug 
-- Copy-Paste : copy src and dst for cross scripts
 - Name for algo boxes
 - Ecartage
 - Display all details = name + type (big) + no_name + neurons
