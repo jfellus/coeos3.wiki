@@ -4,6 +4,9 @@
 
 
 ## Maybe Harder
+- Save Beziers in .symb (annotations) 
+     - Fix writing bug
+     - Check values for relative Bezier
 - Fix all bugs
 - Save everything in .symb (annotations)
      - TODO : Groups
