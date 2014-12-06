@@ -1,18 +1,14 @@
 # Highest priority
 
 ## Easy
-- Ecartage
-- Display all details = name + type (big) + no_name + neurons
-- Display not all details = 
-     - hover => name + type (big) + no_name + neurons
-     - not hover => name +  type (big) only if css ok
-- Properties : check newline problem
-- Save annotations in .symb and .scripts !!!
 
 
 ## Maybe Harder
 - Fix all bugs
 - Save everything in .symb (annotations)
+     - TODO : Groups
+     - TODO : Tags
+
 
 
 # Mid priority
@@ -25,14 +21,10 @@
 - Import template vs. Import script : 
      - import template : absolute path
      - import script : embbed
-- Align
-     - A : align and evenly distribute (smallest side = align, largest side = distribute)
-
 
 # Lowest priority
 
 - Add script properties : "host" (PRT)
-- Smaller link arrow ends
 
 ## Very hard
 - Add async/seq/sync links to infer automatic multiscripts separation
