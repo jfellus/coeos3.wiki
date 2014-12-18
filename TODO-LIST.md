@@ -1,12 +1,14 @@
 # Highest priority
 
 ## Easy
+- cross-script links should be soon automatically converted to f_send/f_recv pairs)
+- Search tab
+     - Search by [type,name]
+     - Complex query [key=value]
 
 
 ## Maybe Harder
-- Save Beziers in .symb (annotations) 
-     - Fix writing bug
-     - Check values for relative Bezier
+- Launching promethe (Themis-like)
 - Fix all bugs
 - Save everything in .symb (annotations)
      - TODO : Groups
@@ -18,12 +20,7 @@
 
 ## Easy
 - List the actual required properties that should appear to the user in the PropertiesForm    ~OK
-- Search tab
-     - Search by [type,name]
-     - Complex query [key=value]
-- Import template vs. Import script : 
-     - import template : absolute path
-     - import script : embbed
+
 
 # Lowest priority
 
@@ -31,4 +28,4 @@
 
 ## Very hard
 - Add async/seq/sync links to infer automatic multiscripts separation
-- cross-script links should be soon automatically converted to f_send/f_recv pairs)
+
