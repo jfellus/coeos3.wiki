@@ -5,9 +5,12 @@
 - Search tab
      - Search by [type,name]
      - Complex query [key=value]
+- link type dropdown
+- link styles 
 
 
 ## Maybe Harder
+- ask save when quit (and thus add modifications detect...)
 - Launching promethe (Themis-like)
 - Fix all bugs
 - Save everything in .symb (annotations)
@@ -20,6 +23,7 @@
 
 ## Easy
 - List the actual required properties that should appear to the user in the PropertiesForm    ~OK
+- old coeos skin
 
 
 # Lowest priority
