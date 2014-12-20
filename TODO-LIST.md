@@ -1,12 +1,11 @@
 # Highest priority
 
 ## Easy
-- cross-script links should be soon automatically converted to f_send/f_recv pairs)
+- Add toolbar
+- Add "Compile" button
 - Search tab
      - Search by [type,name]
      - Complex query [key=value]
-- link type dropdown
-- link styles 
 
 
 ## Maybe Harder
