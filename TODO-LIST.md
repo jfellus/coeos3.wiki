@@ -2,6 +2,7 @@
 
 ## Easy
 - Implement "Compile" action
+      - Add Nils' compiler for symb->script
 - Search tab
      - Search by [type,name]
      - Complex query [key=value]
