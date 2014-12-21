@@ -1,8 +1,7 @@
 # Highest priority
 
 ## Easy
-- Add toolbar
-- Add "Compile" button
+- Implement "Compile" action
 - Search tab
      - Search by [type,name]
      - Complex query [key=value]
