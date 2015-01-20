@@ -1,6 +1,6 @@
 Hey folks !
 
-First of all, let me congratulate you, as you have been able to get here ! Don't know how, but i sincerely hope that you know what you are doing and what you are about to do in a short moment with the wonderful Coeos++ editor. You might eventually revolutionize the entire world. Just keep in mind that P.G. might disagree with what you are going to design. So, now you're warned... and anyway all this is out of my responsibility.
+First of all, let me congratulate you, as you have been able to get here ! Don't know how, but i sincerely hope that you know what you are doing and what you are about to do in a short moment with the wonderful Coeos++ editor. You might eventually revolutionize the entire world. Just keep in mind that P.G. might disagree. So, now you're warned... and anyway all this is out of my responsibility.
 
 J.Fellus 
 
