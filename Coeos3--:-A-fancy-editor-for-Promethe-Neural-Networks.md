@@ -34,3 +34,5 @@ You can now click on the coeos++ icon (in GNOME, you'll find it in Applications/
 
 Enjoy !
 
+
+**IMPORTANT : Don't hesitate to report any bug you discover ! This will greatly improve usability of the software, albeit dramatically decreasing the quality of my thesis manuscript**
