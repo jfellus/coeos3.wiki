@@ -8,22 +8,24 @@ J.Fellus
 
 First create a new directory to put coeos++ sources into.
 Then just type in a console (into this directory) :
-`git clone git@github.com:jfellus/libgraphounet.git
-git clone git@github.com:jfellus/libboiboites.git
-git clone git@github.com:jfellus/coeos3.git
+`
+    git clone git@github.com:jfellus/libgraphounet.git
+    git clone git@github.com:jfellus/libboiboites.git
+    git clone git@github.com:jfellus/coeos3.git
 
-cd libgraphounet
-make external_libs
-make -j4
+    cd libgraphounet
+    make external_libs
+    make -j4
 
-cd ../libboiboites
-make external_libs
-make -j4
+    cd ../libboiboites
+    make external_libs
+    make -j4
 
-cd ../coeos3
-make external_libs
-make -j4
-sudo make install`
+    cd ../coeos3
+    make external_libs
+    make -j4
+    sudo make install
+`
 
 That's it.
 You might have to log out and log in to update the shortcuts that were automatically created in your GNOME environment menus. 
