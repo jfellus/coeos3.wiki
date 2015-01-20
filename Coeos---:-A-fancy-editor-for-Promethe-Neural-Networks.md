@@ -26,7 +26,6 @@ Then just type in a console (into this directory) :
     make external_libs
     make -j4
     sudo make install
-`
 
 That's it.
 You might have to log out and log in to update the shortcuts that were automatically created in your GNOME environment menus. 
