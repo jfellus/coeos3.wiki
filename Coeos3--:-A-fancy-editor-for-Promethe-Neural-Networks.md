@@ -53,3 +53,10 @@ On old linux distributions, you'll have to install GCC 4.8 and G++ 4.8 by typing
     sudo apt-get update
     sudo apt-get install gcc-4.8 g++-4.8
 
+    sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 0
+    sudo update-alternatives --config gcc
+
+    sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 0
+    sudo update-alternatives --config g++
+
+
