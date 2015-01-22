@@ -36,3 +36,17 @@ Enjoy !
 
 
 **IMPORTANT : Don't hesitate to report any bug you discover ! This will greatly improve usability of the software, albeit dramatically decreasing the quality of my thesis manuscript**
+
+
+# Eventual prerequisites
+
+Eventually you'll have to install libmicrohttpd
+
+    sudo apt-add-repository ppa:teward/libmicrohttpd-quantal
+
+On old linux distributions, you'll have to install GCC 4.8 and G++ 4.8 by typing :
+
+    sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+    sudo apt-get update
+    sudo apt-get install gcc-4.8 g++-4.8
+
