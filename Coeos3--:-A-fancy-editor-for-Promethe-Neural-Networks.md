@@ -10,9 +10,9 @@ First create a new directory to put coeos++ sources into.
 Then just type in a console (into this directory) :
 
 
-    git clone git@github.com:jfellus/libgraphounet.git
-    git clone git@github.com:jfellus/libboiboites.git
-    git clone git@github.com:jfellus/coeos3.git
+    git clone https://github.com:jfellus/libgraphounet.git
+    git clone https://github.com:jfellus/libboiboites.git
+    git clone https://github.com:jfellus/coeos3.git
 
     cd libgraphounet
     make external_libs
