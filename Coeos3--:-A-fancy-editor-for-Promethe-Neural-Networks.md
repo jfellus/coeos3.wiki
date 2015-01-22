@@ -43,6 +43,9 @@ Enjoy !
 Eventually you'll have to install libmicrohttpd
 
     sudo apt-add-repository ppa:teward/libmicrohttpd-quantal
+    sudo apt-get update
+    sudo apt-get install libmicrohttpd10
+
 
 On old linux distributions, you'll have to install GCC 4.8 and G++ 4.8 by typing :
 
