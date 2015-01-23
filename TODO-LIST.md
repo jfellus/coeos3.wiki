@@ -6,6 +6,7 @@
 - Search tab
      - Search by [type,name]
      - Complex query [key=value]
+- Display Links norms.
 
 ### Long
 - Popup menus to trigger commands in the canvas
