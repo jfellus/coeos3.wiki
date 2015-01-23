@@ -1,9 +1,14 @@
 # Highest priority
 
 ## Easy
+
+### Fast
 - Search tab
      - Search by [type,name]
      - Complex query [key=value]
+
+### Long
+- Popup menus to trigger commands in the canvas
 
 
 ## Maybe Harder
