@@ -6,10 +6,6 @@
 - Search tab
      - Search by [type,name]
      - Complex query [key=value]
-- Display Links norms.
-
-### Medium 
-- Separate CSS rules and SVGs for 1x1, Nx1, 1xN, NxN, and NxM modules. 
 
 ### Long
 - Popup menus to trigger commands in the canvas
